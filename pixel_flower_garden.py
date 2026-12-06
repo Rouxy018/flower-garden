@@ -5,10 +5,8 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import messagebox
 
-
-NOTE_TEXT = "Hope this made you smile. You are pretty great ☀"
+NOTE_TEXT = "Hope this made you smile. You have a pretty good taste in gardnening (: ☀"
 SAVE_FILE = Path(__file__).with_name("garden_save.json")
-
 
 class PixelFlowerGarden:
     PALETTE = [
